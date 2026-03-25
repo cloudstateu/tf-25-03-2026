@@ -2,13 +2,13 @@ terraform {
   required_providers {
     azurerm = {
       source = "hashicorp/azurerm"
-      version = "3.44.1"
+      version = "4.65.0"
     }
   }
 }
 
 provider "azurerm" {
   # Configuration options
+  resource_provider_registrations = "none"
   features {}
-  subscription_id = "__ID__TWOJEJ__SUBSKRYPCJI__"
 }
